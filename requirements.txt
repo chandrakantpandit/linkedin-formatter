@@ -1,0 +1,4 @@
+# LinkedIn Text Formatter Dependencies
+
+# Clipboard functionality for cross-platform copy/paste
+pyperclip>=1.8.2

@@ -1,0 +1,7 @@
+include README.md
+include QUICKSTART.md
+include LICENSE
+include requirements.txt
+include pyproject.toml
+exclude test_*.txt
+exclude example_extension.py
